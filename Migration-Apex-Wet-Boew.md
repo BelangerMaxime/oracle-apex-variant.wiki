@@ -23,14 +23,14 @@ Voici les étapes:
 
 3.	Aller dans Shared Components - Themes
 
-   a.	Cliquer sur Create
-   b.	Choisir As a copy from another application
-   c.	Choisir Application 156 WET-BOEW Theme Master
-   d.	Copy from Theme 4023. WET-BOEW
-   e.	Copy to this Theme ID 4023 (même ID que le master)
-   f.	Subscribe Theme Yes
-   g.	Cliquer sur Next
-   h.	Cliquer sur Copy Theme
+* * * * *    a.	Cliquer sur Create
+* * * * *    b.	Choisir As a copy from another application
+* * * * *    c.	Choisir Application 156 WET-BOEW Theme Master
+* * * * *    d.	Copy from Theme 4023. WET-BOEW
+* * * * *    e.	Copy to this Theme ID 4023 (même ID que le master)
+* * * * *    f.	Subscribe Theme Yes
+* * * * *    g.	Cliquer sur Next
+* * * * *    h.	Cliquer sur Copy Theme
 
 4.	De retour dans Shared Components - Themes, cliquer sur Switch Theme
  	Current Active Theme Choisir le thème courant (le seul):
