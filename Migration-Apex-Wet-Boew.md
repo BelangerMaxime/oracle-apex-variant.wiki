@@ -17,20 +17,21 @@ Cette méthode est la plus rapide pour démarrer du développement et nous bén�
 ### II.	Application existante
 Ce scénario est considérablement plus long que la création d’une nouvelle application, car nous devons importer ou copier tous les composants du master dans l’application existante.
 Voici les étapes:
+
 1.	Éditer l’application existante en question    
 
 2.	Copier l’application ou prendre un backup (optionnel)
 
-3.	Aller dans Shared Components - Themes
+3.	Aller dans Shared Components - Themes :
 
-    * Cliquer sur Create
-    * Choisir As a copy from another application
-    * Choisir Application 156 WET-BOEW Theme Master
-    * Copy from Theme 4023. WET-BOEW
-    * Copy to this Theme ID 4023 (même ID que le master)
-    * Subscribe Theme Yes
-    * Cliquer sur Next
-    * Cliquer sur Copy Theme
+   *      Cliquer sur Create
+   *      Choisir As a copy from another application
+   *      Choisir Application 156 WET-BOEW Theme Master
+   *      Copy from Theme 4023. WET-BOEW
+   *      Copy to this Theme ID 4023 (même ID que le master)
+   *      Subscribe Theme Yes
+   *      Cliquer sur Next
+   *      Cliquer sur Copy Theme
 
 4.	De retour dans Shared Components - Themes, cliquer sur Switch Theme
  	Current Active Theme Choisir le thème courant (le seul):
@@ -39,15 +40,17 @@ Voici les étapes:
     *	Match Template Switch Classes Yes
     *	Cliquer sur Next
     *	Associer les template logiques ensemble. Exemples:
-        **	WET - No Label → Item - No Label
-        **	WET - Required → Item - Required
-        **	WET - Text only → Region - Empty
-        **	…
+
+         * WET - No Label → Item - No Label
+         * WET - Required → Item - Required
+         * WET - Text only → Region - Empty
+         *	…
    *	Cliquer sur Next
    *	Cliquer sur Switch Theme
 
 5.	Aller dans Shared Components - Lists
-        Cliquer sur Create
+        Cliquer sur Create :
+
    *	As a copy of an Existing List
    *	List in another application
    *	Copy From Application 998 Master - Boew
@@ -60,7 +63,8 @@ Voici les étapes:
         Changer l’attribut Logo pour le titre de l’application
 
 7.	Aller dans Shared Components User Interface Attributes Details
- 	Navigation Menu List - Choisir l’autre que nous avons créé (copié)
+ 	Navigation Menu List - Choisir l’autre que nous avons créé (copié) :
+
    *	Position Top
    *	List template List - Navigation Menu
    *	Navigation Bar implementation List
@@ -70,16 +74,18 @@ Voici les étapes:
 
 8.	Supprimer l’ancien thème (optionnel)
 
-9.	Aller dans Edit Application Definitions, ajouter les 3 chaines de substitution
-   	*      WET_BOEW_PATH → /i/wet-boew/
-        *      THEME_PATH → /i/theme-gcwu-fegc/
-        *      APP_DATE_MODIFIED → Date du jour
-        *      APP_AJAX_MENU_FR → emplacement du menu FR
-        *      APP_AJAX_MENU_EN → emplacement du menu EN
+9.	Aller dans Edit Application Definitions, ajouter les 3 chaines de substitution :
+
+   *   	WET_BOEW_PATH → /i/wet-boew/
+   *    THEME_PATH → /i/theme-gcwu-fegc/
+   *    APP_DATE_MODIFIED → Date du jour
+   *    APP_AJAX_MENU_FR → emplacement du menu FR
+   *    APP_AJAX_MENU_EN → emplacement du menu EN
 
 10.	Aller dans Edit Security Attributes
  	Section Database Session, Initialization PL/SQL Code:
-               pkg_poc_boew.p_init_lang;
+
+              *  pkg_poc_boew.p_init_lang;
 
 11.	Éditer n’importe quelle page
  	Cliquer sur le +, Page as Copy
@@ -167,40 +173,40 @@ Il est important de choisir le bon endroit pour placer du CSS ou du JavaScript. 
 L’application Master - Boew (App ID 998) comporte les composants suivants:
    *	CSS et JavaScript WET-BOEW
    *	Templates WET-BOEW
-       **   Breadcrumb
-       **   Items
-            ***	Blockquote
-            ***	Hidden
-            ***	Optional
-            ***	Required
-       **   Page
- 	    ***   Modal
-	    ***   Standard
-	    ***   Secondary Menu
-       **   Region
-	   ***   Alert
-	   ***   Collapsible
-           ***   Empty
-	   ***   Section (H1 to H6)
-	   ***   Tabs
-       **   Reports
-           ***   Collapsible
-           ***   Standard
+       *   Breadcrumb
+       *   Items
+            *	Blockquote
+            *	Hidden
+            *	Optional
+            * Required
+       *   Page
+ 	    *   Modal
+	    *   Standard
+	    *   Secondary Menu
+       *   Region
+	   *   Alert
+	   *   Collapsible
+           *   Empty
+	   *   Section (H1 to H6)
+	   *   Tabs
+       *   Reports
+           *   Collapsible
+           *   Standard
    *	Application Substitution Strings
-       **   WET_BOEW_PATH
-       **   THEME_PATH
-       **   APP_DATE_MODIFIED
+       *   WET_BOEW_PATH
+       *   THEME_PATH
+       *   APP_DATE_MODIFIED
    *	Security
-       **   Initialisation de la langue par défaut
+       *   Initialisation de la langue par défaut
    *	Page 0
-       **   Breadcrumb universel
-       **   Footer dynamique
-       **   Gestion du changement de langue (dynamic action)
+       *   Breadcrumb universel
+       *   Footer dynamique
+       *   Gestion du changement de langue (dynamic action)
    *	Page 1 (vide)
    *	Listes
-       **   Navigation Bar (top right)
-       **   Navigation Menu (main menu)
-       **   Dynamic footers (About, contact us, news, stay connected)
+       *   Navigation Bar (top right)
+       *   Navigation Menu (main menu)
+       *   Dynamic footers (About, contact us, news, stay connected)
 
 
 
