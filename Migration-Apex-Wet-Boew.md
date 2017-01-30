@@ -1,5 +1,5 @@
 ## Aperçu
-Ce document explique comment utiliser le thème APEX WET-BOEW qui a été conçu pour se conformer aux normes gouvernementales du Canada.
+Ce document explique comment utiliser le thème APEX- WETBOEW qui a été conçu pour se conformer aux normes gouvernementales du Canada.
 Pour faciliter l’adoption du thème, nous avons créé une application vide (master), sans fonctionnalités. Voir l’annexe 1 pour la liste complète des fonctionnalités de cette application. 
 Toutes les applications subséquentes auront leur visuel basé sur cette application vide.
 
@@ -11,7 +11,7 @@ Que ce soit pour une nouvelle application (1) ou une application existante (2), 
 Toute modification du thème doit être faite dans le “master” seulement.
 
 ### I.	Nouvelle application
-Dans le scénario du développement d’une nouvelle application, il est préférable de tout simplement copier l’application “master” du thème: Application ID 156 - WET-BOEW Theme Master.
+Dans le scénario du développement d’une nouvelle application, il est préférable de tout simplement copier l’application “master” du thème: Application ID 998 - Master - Boew.
 Cette méthode est la plus rapide pour démarrer du développement et nous bénéficions de toutes les fonctionnalités du thème en quelques minutes.
 
 ### II.	Application existante
@@ -50,7 +50,7 @@ Voici les étapes:
         Cliquer sur Create
    a.	As a copy of an Existing List
    b.	List in another application
-   c.	Copy From Application 156 WET-BOEW Theme Master
+   c.	Copy From Application 998 Master - Boew
    d.	Copy List Navigation Bar
    e.	New List Name Navigation Bar
    f.	Cliquer sur Copy
@@ -71,11 +71,11 @@ Voici les étapes:
 8.	Supprimer l’ancien thème (optionnel)
 
 9.	Aller dans Edit Application Definitions, ajouter les 3 chaines de substitution
-   a.	WET_BOEW_PATH → /i/wet-boew/
-        THEME_PATH → /i/theme-gcwu-fegc/
-	APP_DATE_MODIFIED → Date du jour
-	APP_AJAX_MENU_FR → emplacement du menu FR
-	APP_AJAX_MENU_EN → emplacement du menu EN
+   a.	*       WET_BOEW_PATH → /i/wet-boew/
+        *       THEME_PATH → /i/theme-gcwu-fegc/
+        * 	APP_DATE_MODIFIED → Date du jour
+        * 	APP_AJAX_MENU_FR → emplacement du menu FR
+        * 	APP_AJAX_MENU_EN → emplacement du menu EN
 
 10.	Aller dans Edit Security Attributes
  	Section Database Session, Initialization PL/SQL Code:
