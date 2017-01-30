@@ -23,28 +23,28 @@ Voici les étapes:
 
 3.	Aller dans Shared Components - Themes
 
-* * * * *    a.	Cliquer sur Create
-* * * * *    b.	Choisir As a copy from another application
-* * * * *    c.	Choisir Application 156 WET-BOEW Theme Master
-* * * * *    d.	Copy from Theme 4023. WET-BOEW
-* * * * *    e.	Copy to this Theme ID 4023 (même ID que le master)
-* * * * *    f.	Subscribe Theme Yes
-* * * * *    g.	Cliquer sur Next
-* * * * *    h.	Cliquer sur Copy Theme
+    * Cliquer sur Create
+    * Choisir As a copy from another application
+    * Choisir Application 156 WET-BOEW Theme Master
+    * Copy from Theme 4023. WET-BOEW
+    * Copy to this Theme ID 4023 (même ID que le master)
+    * Subscribe Theme Yes
+    * Cliquer sur Next
+    * Cliquer sur Copy Theme
 
 4.	De retour dans Shared Components - Themes, cliquer sur Switch Theme
  	Current Active Theme Choisir le thème courant (le seul):
-   a.	to Theme 4023 WET
-   b.	Reset Grid Keep current region and item grid settings
-   c.	Match Template Switch Classes Yes
-   d.	Cliquer sur Next
-   e.	Associer les template logiques ensemble. Exemples:
-        i.	WET - No Label → Item - No Label
-        ii.	WET - Required → Item - Required
-        iii.	WET - Text only → Region - Empty
-        iv.	…
-   f.	Cliquer sur Next
-   g.	Cliquer sur Switch Theme
+    *	to Theme 4023 WET
+    *	Reset Grid Keep current region and item grid settings
+    *	Match Template Switch Classes Yes
+    *	Cliquer sur Next
+    *	Associer les template logiques ensemble. Exemples:
+        **	WET - No Label → Item - No Label
+        **	WET - Required → Item - Required
+        **	WET - Text only → Region - Empty
+        **	…
+   *	Cliquer sur Next
+   *	Cliquer sur Switch Theme
 
 5.	Aller dans Shared Components - Lists
         Cliquer sur Create
